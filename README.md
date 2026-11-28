@@ -289,4 +289,4 @@ This stack is designed for the [F1TENTH Autonomous Racing Competition](https://f
 
 **Maintainer**: mustaeen  
 **Version**: 1.0.0  
-**Last Updated**: january 2025
+**Last Updated**: November 2026
