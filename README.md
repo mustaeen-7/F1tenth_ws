@@ -84,7 +84,7 @@ mkdir -p ~/f1tenth_ws/src
 cd ~/f1tenth_ws/src
 
 # Clone repository
-git clone https://github.com/pranavk-2003/F1tenth.git
+git clone https://github.com/mustaeen-7/F1tenth_ws.git
 cd F1tenth
 
 # Clone submodules
